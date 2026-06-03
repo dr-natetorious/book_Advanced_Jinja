@@ -16,5 +16,5 @@ pytest-asyncio>=0.24.0
 pytest-cov>=6.0.0
 
 # Development dependencies (optional - can be moved to dev group)
-ruff>=0.8.0  # Modern replacement for black, isort, flake8
+ruff>=0.15.15  # Modern replacement for black, isort, flake8
 mypy>=1.13.0
